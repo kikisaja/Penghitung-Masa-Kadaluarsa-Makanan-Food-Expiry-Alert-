@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Expiry Alert 🍎</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 180</span>
+            <h1>🍎 FOOD EXPIRY ALERT</h1>
+            <p>Catat tanggal kedaluarsa bahan makananmu agar tidak mubazir!</p>
+        </header>
+
+        <!-- Form Tambah Makanan -->
+        <form id="food-form" class="food-form">
+            <div class="input-group">
+                <label for="food-name">Nama Bahan Makanan:</label>
+                <input type="text" id="food-name" placeholder="Contoh: Susu UHT, Roti Tawar..." required autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <label for="food-expiry">Tanggal Kedaluarsa:</label>
+                <input type="date" id="food-expiry" required>
+            </div>
+
+            <button type="submit" class="btn-submit">➕ Simpan Bahan Makanan</button>
+        </form>
+
+        <!-- Daftar Makanan Tersimpan -->
+        <div class="food-list-container">
+            <h3>Daftar Makananmu:</h3>
+            <div class="food-list" id="food-list">
+                <!-- Item dirender dinamis via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
